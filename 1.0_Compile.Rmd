@@ -2,11 +2,9 @@
 ```{r setup, include = FALSE}
 # librarys
 library(tidyverse)
-library(dplyr)
 library(lubridate)
 library(chron)
 library(lunar)
-library(ggplot2)
 ```
 
 # Data Prep
